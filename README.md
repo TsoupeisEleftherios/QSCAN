@@ -11,7 +11,7 @@ QSCAN connects to the systems you are authorized to test, records exactly which 
 - **How to fix it**: concrete remediation steps for nginx, Apache httpd, HAProxy, Windows, OpenSSH, Postfix, Dovecot and others
 - **Which articles it relates to**: NIS2, the NIS2 implementing regulation, DORA, GDPR, the EU PQC Recommendation and Roadmap, NIST, BSI TR-02102 and CNSA 2.0, with the exact article, a link to the official text and the date each requirement takes effect
 
-![Hosts registry: every host, its services, its readiness and what needs work](docs/screenshots/03-hosts.png)
+![Hosts registry: every host, its services, its readiness and what needs work](screenshots/03-hosts.png)
 
 ## What QSCAN is, and what it is not
 
@@ -156,31 +156,31 @@ Every host, port, service and check is a cell in a coverage matrix. A scan is **
 
 **Overview of one scan:** readiness score, hosts ready, failures and how long each framework's criteria stay met with today's configuration.
 
-![Scan overview](docs/screenshots/02-overview.png)
+![Scan overview](screenshots/02-overview.png)
 
 **One host:** what needs work, why it matters, how to fix it and which articles it affects, with the raw evidence behind each result.
 
-![Host detail](docs/screenshots/04-host-what-fails.png)
+![Host detail](screenshots/04-host-what-fails.png)
 
 **Readiness by article and host:** every applicable control with its article, source check and result per host.
 
-![Readiness matrix](docs/screenshots/06-compliance-matrix.png)
+![Readiness matrix](screenshots/06-compliance-matrix.png)
 
 **Article detail:** the official text with a link, how QSCAN reads it, the dates, and every host's result. Risk-based provisions such as DORA RTS Article 6(4) are shown as evidence for the assessor.
 
 | | |
 | --- | --- |
-| ![Article detail](docs/screenshots/07-control-detail.png) | ![Evidence for the assessor](docs/screenshots/11-evidence-control.png) |
+| ![Article detail](screenshots/07-control-detail.png) | ![Evidence for the assessor](screenshots/11-evidence-control.png) |
 
 **Report:** what to fix, with remediation steps and the articles each fix closes. Print it or save it as PDF.
 
-![Report, what to fix](docs/screenshots/09-report.png)
+![Report, what to fix](screenshots/09-report.png)
 
 | Coverage: every undecided check with its fix | Crypto inventory per service |
 | --- | --- |
-| ![Coverage](docs/screenshots/08-coverage.png) | ![Crypto inventory](docs/screenshots/05-host-crypto-inventory.png) |
+| ![Coverage](screenshots/08-coverage.png) | ![Crypto inventory](screenshots/05-host-crypto-inventory.png) |
 | **Dark mode** | **On a phone** |
-| ![Dark mode](docs/screenshots/10-overview-dark.png) | ![Phone](docs/screenshots/12-mobile-hosts.png) |
+| ![Dark mode](screenshots/10-overview-dark.png) | ![Phone](screenshots/12-mobile-hosts.png) |
 
 All screenshots come from QSCAN's own test lab (`*.corp.lab` on loopback addresses), not from a real organization.
 
